@@ -3,6 +3,7 @@ go = "latest"
 golangci-lint = "latest"
 java = "latest"
 maven = "latest"
+node = "26.13.0"
 pipx = "latest"
 pnpm = "latest"
 
