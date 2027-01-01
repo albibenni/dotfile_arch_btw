@@ -36,6 +36,8 @@ o.rebind("SUPER + SHIFT + B", "Browser", { launch = "gtk-launch -- brave-browser
 o.bind("SUPER + SHIFT + ALT + B", "Browser (private)", { omarchy = "browser --private" })
 o.bind("SUPER + SHIFT + M", "Music", { omarchy = "spotify" })
 o.bind("SUPER + CTRL + T", "Activity", { tui = "btop" })
+o.bind("SUPER + ALT + T", "Todoist quick add (toggle)",
+    (os.getenv("HOME") or "") .. "/.local/bin/express-todo")
 o.bind("SUPER + SHIFT + D", "Docker", { tui = "lazydocker" })
 o.bind("SUPER + SHIFT + O", "Obsidian", { launch = "obsidian", focus = "^obsidian$" })
 o.bind("SUPER + SHIFT + SLASH", "LocalSend", { launch = "localsend", focus = "localsend" })
